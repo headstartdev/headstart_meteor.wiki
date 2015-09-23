@@ -1,1 +1,1 @@
-Welcome to the headstart_meteor wiki!
+HeadStart Wiki
